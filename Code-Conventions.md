@@ -27,6 +27,7 @@ I've searched some for some formal methods of code's formatting, but I guess eve
         */
 
 
+
  * Adding comments strictly before described statement
 
 
