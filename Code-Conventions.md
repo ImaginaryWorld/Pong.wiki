@@ -6,16 +6,16 @@ I've searched some for some formal methods of code's formatting, but I guess eve
 
 1. About files.
 
-* Files longer than 2000 lines are cumbersome and should be avoided.
-* File name should starts with uppercase letter. If we need to add more words in file's name we're writing them as one, but each one starts with uppercase anyway (example "File", "SomeFile", "SomeVeryBigFile", etc.)
+ * Files longer than 2000 lines are cumbersome and should be avoided.
+ * File name should starts with uppercase letter. If we need to add more words in file's name we're writing them as one, but each one starts with uppercase anyway (example "File", "SomeFile", "SomeVeryBigFile", etc.)
 
 2. Imports
 
-(under development for now)
+ (under development for now)
 
 3. Comments
 
-(under development for now)
+ (under development for now)
 
 4. Classes
 
