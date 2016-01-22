@@ -7,7 +7,7 @@ I've searched some for some formal methods of code's formatting, but I guess eve
 **1. About files.**
 
  * Files longer than 2000 lines are cumbersome and should be avoided.
- * File name should starts with uppercase letter. If we need to add more words in file's name we're writing them as one, but each one starts with uppercase anyway (example "File", "SomeFile", "SomeVeryBigFile", etc.)
+ * File name should starts with uppercase letter. If we need to add more words in file's name we're writing them as one, but each one starts with uppercase anyway (example "File", "SomeFile", "SomeVeryBigFile", etc.).
 
 **2. Imports**
 
@@ -15,7 +15,7 @@ I've searched some for some formal methods of code's formatting, but I guess eve
 
 **3. Comments**
 
- * Each comment's sentence starts with capital letter (also better to use punctuation)
+ * Each comment's sentence starts with capital letter (also better to use punctuation).
 
 
        `/*                                              `  
@@ -28,7 +28,7 @@ I've searched some for some formal methods of code's formatting, but I guess eve
 
 
 
- * Adding comments strictly before described statement
+ * Adding comments strictly before described statement.
 
 
        ` // Some comment.`  
@@ -38,7 +38,7 @@ I've searched some for some formal methods of code's formatting, but I guess eve
         `...`  
         `}`  
 
- * If you need only one line use //
+ * If you need only one line use //.
 
        ` // Some comment.`  
         `void describedMethod {`  
@@ -47,7 +47,7 @@ I've searched some for some formal methods of code's formatting, but I guess eve
         `...`  
         `}` 
 
- * If you need more than one line use block comments like in example above
+ * If you need more than one line use block comments like in example above.
 
          /*    
           * Some comment.   
