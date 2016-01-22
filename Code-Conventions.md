@@ -31,7 +31,7 @@ I've searched some for some formal methods of code's formatting, but I guess eve
 
 7. Lines
 
-(under development for now)
+ (under development for now)
 
 8. Arithmetic
 
