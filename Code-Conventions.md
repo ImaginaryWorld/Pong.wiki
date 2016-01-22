@@ -18,13 +18,13 @@ I've searched some for some formal methods of code's formatting, but I guess eve
  * Each comment's sentence starts with capital letter (also better to use punctuation)
 
 
-       /*
-        * Some comment
-        * I just want to say how good are programm is!
-        * Blah.
-        * Blah, blah.
-        * Blah, blah, blah, blah.
-        */
+       `/*`
+        `* Some comment`
+        `* I just want to say how good are programm is!`
+        `* Blah.`
+        `* Blah, blah.`
+        `* Blah, blah, blah, blah.`
+        `*/`
 
 
 
