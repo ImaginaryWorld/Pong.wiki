@@ -79,7 +79,8 @@ I've searched some for some formal methods of code's formatting, but I guess eve
 
 **4. Whitespaces**
 
- * Two blank lines should always be used in the following circumstances:  
+ * Two blank lines should always be used in the following circumstances:
+  
     • Between class and interface definitions  
 
         class SomeClass {  
