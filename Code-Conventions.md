@@ -39,7 +39,7 @@ I've searched some for some formal methods of code's formatting, but I guess eve
         `...`  
         `}`  
 
- * If you need only one line use //.
+ * If you need only one line - use //.
 
        ` // Some comment.`  
         `void describedMethod {`  
@@ -48,7 +48,7 @@ I've searched some for some formal methods of code's formatting, but I guess eve
         `...`  
         `}` 
 
- * If you need more than one line use block comments like in example above.
+ * If you need more than one line - use block comments like in example above.
 
          /*    
           * Some comment.   
