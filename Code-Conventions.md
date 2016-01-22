@@ -4,7 +4,7 @@ I've searched some for some formal methods of code's formatting, but I guess eve
 
 
 
-**1. Files.**
+**1. Files**
 
  * Files longer than 2000 lines are cumbersome and should be avoided.
  * File name should starts with uppercase letter. If we need to add more words in file's name we're writing them as one, but each one starts with uppercase anyway (example "File", "SomeFile", "SomeVeryBigFile", etc.).
@@ -22,7 +22,7 @@ I've searched some for some formal methods of code's formatting, but I guess eve
 
 
        `int i;           `  
-       ` describedStatement();  // Some comment.   `                         
+       ` describedStatement();  // Some comment   `                         
 
     Correct method:
 
@@ -34,7 +34,7 @@ I've searched some for some formal methods of code's formatting, but I guess eve
 
 
        `/*                                              `   
-       ` * Some comment.                                 `   
+       ` * Some comment                                 `   
        ` * I just want to say how good are programm is! `  
        ` * Blah.                                        `  
        ` * Blah, blah.                                  `  
@@ -46,7 +46,7 @@ I've searched some for some formal methods of code's formatting, but I guess eve
  * (3.3) Adding comments strictly _before_ described statement.
 
 
-       ` // Some comment.`  
+       ` // Some comment`  
         `class DescribedStatement {`  
         `..`  
         `......`  
@@ -55,7 +55,7 @@ I've searched some for some formal methods of code's formatting, but I guess eve
 
  * (3.4.1) If you need _only one line_ - use //.
 
-       ` // Some comment.`  
+       ` // Some comment`  
         `void describedMethod {`  
         `..`  
         `......`  
@@ -65,11 +65,11 @@ I've searched some for some formal methods of code's formatting, but I guess eve
  * (3.4.2) If you need _more than one line_ (if you comment is too long or just to express your thoughts better) - use block comments like in example above.
 
          /*    
-          * Some comment.   
+          * Some comment   
           * I need more lines!  
           * I said MORE lines!!    
-          * And thats not the end.   
-          * Ok, I said everything.  
+          * And thats not the end   
+          * Ok, I said everything  
           */  
           void describedMethod {  
           ..  
