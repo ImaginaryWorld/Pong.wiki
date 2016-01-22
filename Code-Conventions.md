@@ -16,6 +16,30 @@ I've searched some for some formal methods of code's formatting, but I guess eve
 
 **3. Comments**
 
+ * Each comment starts with a new line (nothing should be before comment in this line)
+
+    Not correct:
+
+
+       `int i; /*                                              `  
+       ` * Some comment.                                 `  
+       ` * I just want to say how good are programm is! `  
+       ` * Blah.                                        `  
+       ` * Blah, blah.                                  `  
+       ` * Blah, blah, blah, blah.                      `  
+       ` */                                             `  
+
+    Correct:
+
+     `   int i;`
+       `/*      `                                         
+       ` * Some comment.                                 `  
+       ` * I just want to say how good are programm is! `  
+       ` * Blah.                                        `  
+       ` * Blah, blah.                                  `  
+       ` * Blah, blah, blah, blah.                      `  
+       ` */                                             `  
+
  * Each comment's sentence starts with capital letter (also better to use punctuation).
 
 
