@@ -83,7 +83,15 @@ I've searched some for some formal methods of code's formatting, but I guess eve
 
  (under development for now)
 
-**9. Try/catch statements**
+**9. For, while statements**
+
+ (under development for now)
+
+**10. If-else, swith-case statements**
+
+ (under development for now)
+
+**11. Try/catch statements**
 
  (under development for now)
 
