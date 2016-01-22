@@ -82,26 +82,26 @@ I've searched some for some formal methods of code's formatting, but I guess eve
  * Two blank lines should always be used in the following circumstances:  
     • Between class and interface definitions  
 
-        `class SomeClass {`  
-	       ` public void doSomething() {`  
-		       `float delta = 10;`  
-	              `	     `  
-		       `for (int i = 0; i < delta; i++)`   
-			      `delta++;`   
-	      `}`    
+        class SomeClass {  
+	        public void doSomething() {  
+		       float delta = 10;  
+	              	       
+		       for (int i = 0; i < delta; i++)   
+			      delta++;   
+	      }   
 	 `}`   
-	 `  `  
-	 `  `  
-         `// This class is useful`  
-        `class SomeClass2 {`  
-	       ` public void doSomething() {`  
-		       `float delta = 10;`  
-	              `	     `  
-		       `for (int i = 0; i < delta; i++)`   
-			      `delta++;`   
-	      `}`    
+	 `  `   
+	 `  `   
+
+         // This class is useful   
+        class SomeClass2 {   
+	        public void doSomething() {  
+		       float delta = 10;  
+	              	       
+		       for (int i = 0; i < delta; i++)   
+			      delta++;  
+	      }    
 	 `}`   
-	 `  `
 
 * One blank line should always be used in the following circumstances:  
         
