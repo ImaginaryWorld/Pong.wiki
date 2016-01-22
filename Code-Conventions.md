@@ -16,13 +16,13 @@ I've searched some for some formal methods of code's formatting, but I guess eve
 
 **3. Comments**
 
- * Each comment starts with a new line (nothing should be before comment in this line)
+ * (3.1) Each comment starts with a new line (nothing should be before comment in this line)
 
     Not our method:
 
 
-       `int i;           `
-       ` describedStatement();  // Some comment.           `                         
+       `int i;           `  
+       ` describedStatement();  // Some comment.   `                         
 
     Correct method:
 
@@ -30,7 +30,7 @@ I've searched some for some formal methods of code's formatting, but I guess eve
        `// Some comment`  
        ` describedStatement();  `                                          
 
- * Each comment's sentence starts with capital letter (also better to use punctuation).
+ * (3.2) Each comment's sentence starts with capital letter (also better to use punctuation).
 
 
        `/*                                              `   
@@ -43,7 +43,7 @@ I've searched some for some formal methods of code's formatting, but I guess eve
 
 
 
- * Adding comments strictly _before_ described statement.
+ * (3.3) Adding comments strictly _before_ described statement.
 
 
        ` // Some comment.`  
@@ -53,7 +53,7 @@ I've searched some for some formal methods of code's formatting, but I guess eve
         `...`  
         `}`  
 
- * If you need _only one line_ - use //.
+ * (3.4.1) If you need _only one line_ - use //.
 
        ` // Some comment.`  
         `void describedMethod {`  
@@ -62,7 +62,7 @@ I've searched some for some formal methods of code's formatting, but I guess eve
         `...`  
         `}` 
 
- * If you need _more than one line_ (if you comment is too long or just to express your thoughts better) - use block comments like in example above.
+ * (3.4.2) If you need _more than one line_ (if you comment is too long or just to express your thoughts better) - use block comments like in example above.
 
          /*    
           * Some comment.   
@@ -77,35 +77,90 @@ I've searched some for some formal methods of code's formatting, but I guess eve
           ...  
           }     
 
-**4. Classes**
+**4. Whitespaces**
+
+ * Two blank lines should always be used in the following circumstances:  
+    • Between class and interface definitions  
+
+        `class SomeClass {`  
+	       ` public void doSomething() {`  
+		       `float delta = 10;`  
+	              `	     `  
+		       `for (int i = 0; i < delta; i++)`   
+			      `delta++;`   
+	      `}`    
+	 `}`   
+	 `  `  
+	 `  `  
+         `// This class is useful`  
+        `class SomeClass2 {`  
+	       ` public void doSomething() {`  
+		       `float delta = 10;`  
+	              `	     `  
+		       `for (int i = 0; i < delta; i++)`   
+			      `delta++;`   
+	      `}`    
+	 `}`   
+	 `  `
+
+* One blank line should always be used in the following circumstances:  
+        
+    • Between methods
+
+
+    ` public void doSomething() {`  
+		`float delta = 10;`  
+	`	`  
+		`for (int i = 0; i < delta; i++)`   
+			`delta++;`   
+	`}`   
+	`  `  
+        `// This method searching for something`  
+	`public int searchSomething() {`   
+	`  `	
+	`}`  
+
+    • Between the local variables in a method and its first statement  
+
+
+     `public void doSomething {`  
+     `float delta = 10;`  
+     `  `   
+     `for (i = 0; i < delta; i++)`  
+     `          ``delta++`  
+     `...`   
+     `}`  
+ 
+
+**5. Classes**
 
  (under development for now)
 
-**5. Methods**
+**6. Methods**
 
  (under development for now)
 
-**6. Fields**
+**7. Fields**
 
  (under development for now)
 
-**7. Lines**
+**8. Lines**
 
  (under development for now)
 
-**8. Arithmetic**
+**9. Arithmetic**
 
  (under development for now)
 
-**9. For, while statements**
+**10. For, while statements**
 
  (under development for now)
 
-**10. If-else, swith-case statements**
+**11. If-else, swith-case statements**
 
  (under development for now)
 
-**11. Try/catch statements**
+**12. Try/catch statements**
 
  (under development for now)
 
