@@ -6,9 +6,9 @@ I've searched some for some formal methods of code's formatting, but I guess eve
 
 **1. Files**
 
- * Files longer than 2000 lines are cumbersome and should be avoided.
- * File name should starts with uppercase letter. If we need to add more words in file's name we're writing them as one, but each one starts with uppercase anyway (example "File", "SomeFile", "SomeVeryBigFile", etc.).
- * This rules not acting on the assets files (such as pictures or sounds). They can be any suitable size and name.
+ * Files longer than 2000 lines are cumbersome and should be avoided
+ * File name should starts with uppercase letter. If we need to add more words in file's name we're writing them as one, but each one starts with uppercase anyway (example "File", "SomeFile", "SomeVeryBigFile", etc.)
+ * This rules not acting on the assets files (such as pictures or sounds). They can be any suitable size and name
 
 **2. Imports**
 
@@ -30,7 +30,7 @@ I've searched some for some formal methods of code's formatting, but I guess eve
        `// Some comment`  
        ` describedStatement();  `                                          
 
- * (3.2) Each comment's sentence starts with capital letter (also better to use punctuation).
+ * (3.2) Each comment's sentence starts with capital letter (also better to use punctuation)
 
 
        `/*                                              `   
@@ -43,7 +43,7 @@ I've searched some for some formal methods of code's formatting, but I guess eve
 
 
 
- * (3.3) Adding comments strictly _before_ described statement.
+ * (3.3) Adding comments strictly _before_ described statement
 
 
        ` // Some comment`  
@@ -53,7 +53,7 @@ I've searched some for some formal methods of code's formatting, but I guess eve
         `...`  
         `}`  
 
- * (3.4.1) If you need _only one line_ - use //.
+ * (3.4.1) If you need _only one line_ - use //
 
        ` // Some comment`  
         `void describedMethod {`  
@@ -62,7 +62,7 @@ I've searched some for some formal methods of code's formatting, but I guess eve
         `...`  
         `}` 
 
- * (3.4.2) If you need _more than one line_ (if you comment is too long or just to express your thoughts better) - use block comments like in example above.
+ * (3.4.2) If you need _more than one line_ (if you comment is too long or just to express your thoughts better) - use block comments like in example above
 
          /*    
           * Some comment   
