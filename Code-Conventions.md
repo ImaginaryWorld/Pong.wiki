@@ -50,11 +50,11 @@ I've searched some for some formal methods of code's formatting, but I guess eve
  * If you need more than one line use block comments like in example above
 
       `/* 
-        * Some comment.
-        * I need more lines!
-        * I said MORE lines!!!
-        * And thats not the end.
-        * Ok, I said everything.
+        * Some comment.  
+        * I need more lines!  
+        * I said MORE lines!!!  
+        * And thats not the end.  
+        * Ok, I said everything.  
         */  
         void describedMethod {  
         ..  
