@@ -18,17 +18,17 @@ I've searched some for some formal methods of code's formatting, but I guess eve
 
  * Each comment starts with a new line (nothing should be before comment in this line)
 
-    Not correct:
+    Not our method:
 
 
        `int i;           `
-       ` // Some comment.           `                         
+       ` describedStatement();  // Some comment.           `                         
 
-    Correct:
+    Correct method:
 
      `   int i;`  
-       `// Some comment`
-       ` describedStatement();  `                                         
+       `// Some comment`  
+       ` describedStatement();  `                                          
 
  * Each comment's sentence starts with capital letter (also better to use punctuation).
 
