@@ -19,7 +19,7 @@ I've searched some for some formal methods of code's formatting, but I guess eve
 
 
        `/*                                              `  
-       ` * Some comment                                 `  
+       ` * Some comment.                                 `  
        ` * I just want to say how good are programm is! `  
        ` * Blah.                                        `  
        ` * Blah, blah.                                  `  
@@ -31,14 +31,36 @@ I've searched some for some formal methods of code's formatting, but I guess eve
  * Adding comments strictly before described statement
 
 
-       ` // Some comment`  
+       ` // Some comment.`  
         `class DescribedStatement {`  
         `..`  
         `......`  
         `...`  
         `}`  
 
+ * If you need only one line use //
 
+       ` // Some comment.`  
+        `void describedMethod {`  
+        `..`  
+        `......`  
+        `...`  
+        `}` 
+
+ * If you need more than one line use block comments like in example above
+
+      `/* 
+        * Some comment.
+        * I need more lines!
+        * I said MORE lines!!!
+        * And thats not the end.
+        * Ok, I said everything.
+        */  
+        void describedMethod {  
+        ..  
+        ......  
+        ...  
+        }` 
 
 **4. Classes**
 
