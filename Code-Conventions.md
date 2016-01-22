@@ -19,15 +19,15 @@ I've searched some for some formal methods of code's formatting, but I guess eve
 
 4. Classes
 
-(under development for now)
+ (under development for now)
 
 5. Methods
 
-(under development for now)
+ (under development for now)
 
 6. Fields
 
-(under development for now)
+ (under development for now)
 
 7. Lines
 
@@ -35,11 +35,11 @@ I've searched some for some formal methods of code's formatting, but I guess eve
 
 8. Arithmetic
 
-(under development for now)
+ (under development for now)
 
 9. Try/catch statements
 
-(under development for now)
+ (under development for now)
 
 
 ***
