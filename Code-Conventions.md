@@ -1,46 +1,68 @@
-Here's will be some information about our code conventions.
+**Here's will be some information about our code conventions.**
 
 I've searched some for some formal methods of code's formatting, but I guess everyone just doing it as they get used to. And also we have Java Code Conventions (http://www.oracle.com/technetwork/java/codeconventions-150003.pdf), with some complicated rules... So I think I'll just put some of them here to create a basis, and the rest we will add later.
 
 
 
-1. About files.
+**1. About files.**
 
  * Files longer than 2000 lines are cumbersome and should be avoided.
  * File name should starts with uppercase letter. If we need to add more words in file's name we're writing them as one, but each one starts with uppercase anyway (example "File", "SomeFile", "SomeVeryBigFile", etc.)
 
-2. Imports
+**2. Imports**
 
  (under development for now)
 
-3. Comments
+**3. Comments**
+
+ * Each comment's sentence starts with capital letter (also better to use punctuation)
+
+
+       /*
+        * Some comment
+        * I just want to say how good are programm is!
+        * Blah.
+        * Blah, blah.
+        * Blah, blah, blah, blah.
+        */
+
+
+ * Adding comments strictly before described statement
+
+
+        // Some comment
+        class DescribedStatement {
+        ..
+        ......
+        ...
+        }
+
+
+
+**4. Classes**
 
  (under development for now)
 
-4. Classes
+**5. Methods**
 
  (under development for now)
 
-5. Methods
+**6. Fields**
 
  (under development for now)
 
-6. Fields
+**7. Lines**
 
  (under development for now)
 
-7. Lines
+**8. Arithmetic**
 
  (under development for now)
 
-8. Arithmetic
-
- (under development for now)
-
-9. Try/catch statements
+**9. Try/catch statements**
 
  (under development for now)
 
 
-***
+*******
 Of course thats not everything, so new paragraphs will be created as we will need them here.
