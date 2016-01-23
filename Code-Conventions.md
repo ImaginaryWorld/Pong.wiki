@@ -135,7 +135,7 @@ I've searched some for some formal methods of code's formatting, but I guess eve
 
 **5. Classes**
 
- (under development for now)
+*  Class name should starts with uppercase letter. If we need to add more words in file's name we're writing them as one, but each one starts with uppercase anyway (example "Class", "SomeClass", "SomeCreativeClass", etc.)
 
 **6. Methods**
 
