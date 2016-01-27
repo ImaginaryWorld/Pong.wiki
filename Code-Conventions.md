@@ -139,7 +139,7 @@ I've searched some for some formal methods of code's formatting, but I guess eve
 
 **6. Methods**
 
- (under development for now)
+*  Method name should starts with lowercase letter. If we need to add more words in file's name we're writing them as one, but extra words starts with uppercase (example "method", "someMethod", "someCoolMethod", etc.)
 
 **7. Fields**
 
