@@ -7,7 +7,7 @@ I've searched some for some formal methods of code's formatting, but I guess eve
 **1. Files**
 
  * Files longer than 2000 lines are cumbersome and should be avoided
- * File name should starts with uppercase letter. If we need to add more words in file's name we're writing them as one, but each one starts with uppercase anyway (example "File", "SomeFile", "SomeVeryBigFile", etc.)
+ * File name should always starts with uppercase letter. If we need to add more words in file's name we're connect them in one, using uppercase as discriminator (example "File", "SomeFile", "SomeVeryBigFile", etc.)
  * This rules not acting on the assets files (such as pictures or sounds). They can be any suitable size and name
 
 **2. Imports**
@@ -135,11 +135,11 @@ I've searched some for some formal methods of code's formatting, but I guess eve
 
 **5. Classes**
 
-*  Class name should starts with uppercase letter. If we need to add more words in file's name we're writing them as one, but each one starts with uppercase anyway (example "Class", "SomeClass", "SomeCreativeClass", etc.)
+*  Class name should starts with uppercase letter. If we need to add more words in file's name we're writing them as one, using uppercase as desriminator (example "Class", "SomeClass", "SomeCreativeClass", etc.)
 
 **6. Methods**
 
-*  Method name should starts with lowercase letter. If we need to add more words in file's name we're writing them as one, but extra words starts with uppercase (example "method", "someMethod", "someCoolMethod", etc.)
+*  Method name should starts with lowercase letter. If we need to add more words in file's name we're writing them as one, but first letters of extra words is uppercase (example "method", "someMethod", "someCoolMethod", etc.)
 
 **7. Fields**
 
