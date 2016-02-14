@@ -147,7 +147,15 @@ I've searched some for some formal methods of code's formatting, but I guess eve
 
 **8. Lines**
 
- (under development for now)
+Each line should contain at most one statement.
+
+     `public void doSomething {`  
+     `float delta = 10;`  
+     `delta--;`   
+     `delta++`  
+     `delta = delta + 10`
+     `delta *= 20.5f;`   
+     `}`  
 
 **9. Arithmetic**
 
